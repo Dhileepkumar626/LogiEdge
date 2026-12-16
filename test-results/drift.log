@@ -1,0 +1,43 @@
+2026-11-06 02:24:14.697204: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-11-06 02:24:14.728848: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-11-06 02:24:14.728878: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-11-06 02:24:14.729669: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-11-06 02:24:14.734586: I external/local_tsl/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-11-06 02:24:14.734756: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-11-06 02:24:15.523961: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+[DRIFT] reference=[0.0, 0.0, 0.0, 1.0] window=100 every 5s
+[DRIFT] 02:24:21 n=  7 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000
+[DRIFT] 02:24:26 n= 17 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000
+[DRIFT] 02:24:31 n= 27 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000
+[DRIFT] 02:24:36 n= 37 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000
+[DRIFT] 02:24:41 n= 47 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000
+[DRIFT] 02:24:46 n= 57 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000
+[DRIFT] 02:24:51 n= 63 dist=[0.1, 0.0, 0.0, 0.9] PSI=0.662
+[LOGIBRIDGE DRIFT ALERT] PSI=0.662
+[DRIFT] 02:24:56 n= 73 dist=[0.22, 0.0, 0.0, 0.78] PSI=1.739
+[LOGIBRIDGE DRIFT ALERT] PSI=1.739
+[DRIFT] 02:25:01 n= 83 dist=[0.31, 0.0, 0.0, 0.69] PSI=2.638
+[LOGIBRIDGE DRIFT ALERT] PSI=2.638
+[DRIFT] 02:25:06 n= 90 dist=[0.3, 0.0, 0.0, 0.7] PSI=2.508
+[LOGIBRIDGE DRIFT ALERT] PSI=2.508
+[DRIFT] 02:25:11 n=100 dist=[0.27, 0.0, 0.0, 0.73] PSI=2.217
+[LOGIBRIDGE DRIFT ALERT] PSI=2.217
+[DRIFT] 02:25:16 n=100 dist=[0.27, 0.0, 0.0, 0.73] PSI=2.217
+[LOGIBRIDGE DRIFT ALERT] PSI=2.217
+[DRIFT] 02:25:21 n=100 dist=[0.27, 0.0, 0.0, 0.73] PSI=2.217
+[LOGIBRIDGE DRIFT ALERT] PSI=2.217
+[DRIFT] 02:25:26 n=100 dist=[0.27, 0.0, 0.0, 0.73] PSI=2.217
+[LOGIBRIDGE DRIFT ALERT] PSI=2.217
+[DRIFT] 02:25:31 n=100 dist=[0.27, 0.0, 0.0, 0.73] PSI=2.217
+[LOGIBRIDGE DRIFT ALERT] PSI=2.217
+[DRIFT] 02:25:36 n=100 dist=[0.27, 0.0, 0.0, 0.73] PSI=2.217
+[LOGIBRIDGE DRIFT ALERT] PSI=2.217
+[DRIFT] 02:25:41 n=100 dist=[0.24, 0.0, 0.0, 0.76] PSI=1.933
+[LOGIBRIDGE DRIFT ALERT] PSI=1.933
+[DRIFT] 02:25:46 n=100 dist=[0.14, 0.0, 0.0, 0.86] PSI=1.035
+[LOGIBRIDGE DRIFT ALERT] PSI=1.035
+[DRIFT] 02:25:51 n=100 dist=[0.04, 0.0, 0.0, 0.96] PSI=0.241
+[DRIFT] 02:25:56 n=100 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000
+[DRIFT] 02:26:01 n=100 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000
+[DRIFT] 02:26:06 n=100 dist=[0.0, 0.0, 0.0, 1.0] PSI=0.000

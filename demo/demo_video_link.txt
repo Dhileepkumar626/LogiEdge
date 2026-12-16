@@ -1,0 +1,17 @@
+================================================================================
+LogiEdge – Edge AI Cold-Chain Monitoring System (FreightBridge Pilot)
+Group 40 – Demonstration Video Link
+================================================================================
+
+Team Members (Group 40):
+- Guntur V N S Krishna Prasad (BITS ID: 2025AE05090)
+- Dhileepkumar K              (BITS ID: 2025AE05227)
+- Kantheti Raju Mithra        (BITS ID: 2025AE05170)
+- Akhila Jayanthi             (BITS ID: 2025AE05157)
+
+GitHub Repository:
+https://github.com/akhilajayanthi-bits/MLE_Group_40
+
+DEMONSTRATION VIDEO LINK (Google Drive - Anyone with link):
+https://drive.google.com/file/d/1tKnR47HVMG6bgJHI6y0IFGw-Od5LJkfv/view?usp=sharing
+

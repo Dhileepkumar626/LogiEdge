@@ -1,0 +1,4 @@
+variant,file,mean_latency_ms,p95_latency_ms,size_kb,accuracy_pct,class2_recall_pct,energy_mj,cpu_pct_of_package,pareto_optimal
+M1 FP32,m1_fp32.tflite,0.0068,0.007,5.19,100.0,100.0,0.025548,25.0,True
+M2 PTQ INT8,m2_ptq_int8.tflite,0.0127,0.0127,3.38,100.0,100.0,0.047753,25.0,False
+M3 Pruned+INT8,m3_pruned_int8.tflite,0.0125,0.0125,2.94,100.0,100.0,0.046791,25.0,True
